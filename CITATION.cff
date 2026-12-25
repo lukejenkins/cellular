@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these notes or tools, please cite them using the metadata from this file."
+type: dataset
+title: cellular
+abstract: "Notes, tools, and reverse-engineering findings for working with cellular modems"
+authors:
+  - family-names: Jenkins
+    given-names: Wm. Luke
+    orcid: https://orcid.org/0009-0005-4339-9255
+repository-code: https://github.com/lukejenkins/cellular
+url: https://github.com/lukejenkins/cellular
+license: CC-BY-SA-4.0
